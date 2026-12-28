@@ -11,7 +11,7 @@ services:
       ENABLE_WHITELIST: "true"
       TYPE: PAPER
     volumes:
-      - ./data:/data
+      - ../data/minecraft:/data
 
   frpc:
     image: snowdreamtech/frpc:latest
