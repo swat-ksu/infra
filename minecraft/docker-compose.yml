@@ -12,10 +12,10 @@ services:
       TYPE: PAPER
     volumes:
       - ./data:/data
-      
+
   frpc:
     image: snowdreamtech/frpc:latest
-    container_name: hh-frpc
+    container_name: frpc
     restart: unless-stopped
     configs:
       - source: frpc_config
