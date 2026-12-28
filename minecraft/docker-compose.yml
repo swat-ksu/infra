@@ -1,0 +1,38 @@
+services:
+  mc:
+    image: itzg/minecraft-server:latest
+    container_name: mc
+    restart: unless-stopped
+    pull_policy: daily
+    tty: true
+    stdin_open: true
+    environment:
+      EULA: "TRUE"
+      ENABLE_WHITELIST: "true"
+      TYPE: PAPER
+    volumes:
+      - ./data:/data
+      
+  frpc:
+    image: snowdreamtech/frpc:latest
+    container_name: hh-frpc
+    restart: unless-stopped
+    configs:
+      - source: frpc_config
+        target: /etc/frp/frpc.toml
+
+configs:
+  frpc_config:
+    content: |
+      serverAddr = "192.3.30.177"
+      serverPort = 7000
+
+      auth.method = "token"
+      auth.token = "${FRP_TOKEN}"
+
+      [[proxies]]
+      name = "minecraft"
+      type = "tcp"
+      localIP = "mc"
+      localPort = 25565
+      remotePort = 25565
