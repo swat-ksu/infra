@@ -13,9 +13,8 @@ services:
       VERSION: "1.26.3"
       MEMORY: "4096M"
       MAX_PLAYERS: "100"
-      MOTD: "Official SwAT@KSU Minecraft Server (Powered by Docker)"
-      ICON: "https://github.com/swat-ksu/org/blob/main/assets/swat_logo-64x64.png?r\
-        aw=true"
+      MOTD: "Official SwAT@KSU Minecraft Server"
+      ICON: "https://github.com/swat-ksu/org/blob/main/assets/swat_logo-64x64.png?raw=true"
       ENTITY_BROADCAST_RANGE_PERCENTAGE: "120"
       SIMULATION_DISTANCE: "16"
       VIEW_DISTANCE: "32"
