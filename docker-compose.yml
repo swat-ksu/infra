@@ -6,3 +6,4 @@ include:
   - ./glance/docker-compose.yml
   - ./hermes/docker-compose.yml
   - ./outline/docker-compose.yml
+  - ./minecraft/docker-compose.yml
