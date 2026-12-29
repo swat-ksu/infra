@@ -1,5 +1,5 @@
 services:
-  mc:
+  smp:
     image: itzg/minecraft-server:latest
     container_name: mc
     restart: unless-stopped
@@ -11,6 +11,8 @@ services:
       ENABLE_WHITELIST: "false"
       TYPE: PAPER
       VERSION: "26.3"
+      PLUGINS: |
+        https://github.com/swat-ksu/mc-plug-k/releases/latest/download/mc-plug-k.jar
       MEMORY: "4096M"
       MAX_PLAYERS: "100"
       MOTD: "Official SwAT@KSU Minecraft Server"
