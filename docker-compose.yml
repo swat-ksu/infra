@@ -5,5 +5,5 @@ include:
   - ./discord-bot/docker-compose.yml
   - ./glance/docker-compose.yml
   - ./hermes/docker-compose.yml
-  - ./outline/docker-compose.yml
   - ./minecraft/docker-compose.yml
+  - ./outline/docker-compose.yml
