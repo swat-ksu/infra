@@ -10,7 +10,7 @@ services:
       EULA: "TRUE"
       ENABLE_WHITELIST: "false"
       TYPE: PAPER
-      VERSION: "1.26.3"
+      VERSION: "26.3"
       MEMORY: "4096M"
       MAX_PLAYERS: "100"
       MOTD: "Official SwAT@KSU Minecraft Server"
